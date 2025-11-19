@@ -1,0 +1,125 @@
+R1-P1:
+  start_time: "10:29:36"
+  end_time: "10:30:35"
+  duration: 45.61
+  file_name: "rostopic_data_20250930_022934.log"
+R1-P2:
+  start_time: "11:37:15"
+  end_time: "11:38:00"
+  duration: 48.53
+  file_name: "rostopic_data_20250930_034342.log"
+R1-P3:
+  start_time: "11:51:22"
+  end_time: "11:51:53"
+  duration: 32.29
+  file_name: "rostopic_data_20250930_035623.log"
+R1-P4:
+  start_time: "11:59:13"
+  end_time: "11:59:59"
+  duration: 45.92
+  file_name: "rostopic_data_20250930_040555.log"
+R1-P5:
+  start_time: "12:11:13"
+  end_time: "12:12:50"
+  duration: 96.25
+  file_name: "rostopic_data_20250930_042427.log"
+R2-P1:
+  start_time: "11:00:56"
+  end_time: "11:01:39"
+  duration: 42.03
+  file_name: "rostopic_data_20250930_030050.log"
+R2-P2:
+  start_time: "11:39:00"
+  end_time: "11:39:46"
+  duration: 43.02
+  file_name: "rostopic_data_20250930_034220.log"
+R2-P3:
+  start_time: "11:53:00"
+  end_time: "11:53:34"
+  duration: 32.50
+  file_name: "rostopic_data_20250930_035516.log"
+R2-P4:
+  start_time: "12:00:57"
+  end_time: "12:01:39"
+  duration: 42.34
+  file_name: "rostopic_data_20250930_040432.log"
+R2-P5:
+  start_time: "12:22:02"
+  end_time: "12:23:48"
+  duration: 99.36
+  file_name: "rostopic_data_20250930_042202.log"
+R3-P1:
+  start_time: "11:05:55"
+  end_time: "11:06:38"
+  duration: 43.08
+  file_name: "rostopic_data_20250930_030551.log"
+R3-P2:
+  start_time: "11:40:53"
+  end_time: "11:41:42"
+  duration: 47.03
+  file_name: "rostopic_data_20250930_034053.log"
+R3-P3:
+  start_time: "11:54:19"
+  end_time: "11:54:50"
+  duration: 32.50
+  file_name: "rostopic_data_20250930_035410.log"
+R3-P4:
+  start_time: "12:02:54"
+  end_time: "12:03:42"
+  duration: 48.68
+  file_name: "rostopic_data_20250930_040251.log"
+R3-P5:
+  start_time: "12:16:07"
+  end_time: "12:17:48"
+  duration: 99.36
+  file_name: "rostopic_data_20250930_041607.log"
+R4-P1:
+  start_time: "11:08:10"
+  end_time: "11:08:57"
+  duration: 42.79
+  file_name: "rostopic_data_20250930_030808.log"
+R4-P2:
+  start_time: "11:42:21"
+  end_time: "11:43:09"
+  duration: 49.22
+  file_name: "rostopic_data_20250930_033857.log"
+R4-P3:
+  start_time: "11:55:25"
+  end_time: "11:55:55"
+  duration: 32.62
+  file_name: "rostopic_data_20250930_035257.log"
+R4-P4:
+  start_time: "12:04:37"
+  end_time: "12:05:23"
+  duration: 45:79
+  file_name: "rostopic_data_20250930_040052.log"
+R4-P5:
+  start_time: "12:13:48"
+  end_time: "12:15:32"
+  duration: 97.73
+  file_name: "rostopic_data_20250930_041348.log"
+R5-P1:
+  start_time: "11:09:55"
+  end_time: "11:10:38"
+  duration: 41.18
+  file_name: "rostopic_data_20250930_030952.log"
+R5-P2:
+  start_time: "11:43:45"
+  end_time: "11:44:30"
+  duration: 43.79
+  file_name: "rostopic_data_20250930_033711.log"
+R5-P3:
+  start_time: "11:56:27"
+  end_time: "11:57:00"
+  duration: 33.25
+  file_name: "rostopic_data_20250930_035118.log"
+R5-P4:
+  start_time: "12:06:03"
+  end_time: "12:06:48"
+  duration: 42.62
+  file_name: "rostopic_data_20250930_035908.log"
+R5-P5:
+  start_time: "12:24:29"
+  end_time: "12:26:09"
+  duration: 98.15
+  file_name: "rostopic_data_20250930_041113.log"

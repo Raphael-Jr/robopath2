@@ -1,0 +1,27 @@
+ros1:
+  time_field:
+    sec: "header.stamp.secs"
+    nsec: "header.stamp.nsecs"
+  position_field:
+    x: "pose.pose.position.x"
+    y: "pose.pose.position.y"
+    z: "pose.pose.position.z"
+  orientation_field:
+    x: "pose.pose.orientation.x"
+    y: "pose.pose.orientation.y"
+    z: "pose.pose.orientation.z"
+    w: "pose.pose.orientation.w"
+
+ros2:
+  time_field:
+    sec: "header.stamp.sec"
+    nsec: "header.stamp.nanosec"
+  position_field:
+    x: "pose.pose.position.x"
+    y: "pose.pose.position.y"
+    z: "pose.pose.position.z"
+  orientation_field:
+    x: "pose.pose.orientation.x"
+    y: "pose.pose.orientation.y"
+    z: "pose.pose.orientation.z"
+    w: "pose.pose.orientation.w"
